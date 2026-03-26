@@ -2,7 +2,7 @@
 End-to-end customer churn prediction project using Gradient Boosting with Streamlit deployment.
 
 # 🧠 ChurnIQ – Customer Churn Prediction App
-
+http://localhost:8510/
 An end-to-end **customer churn prediction system** built using **Gradient Boosting** and deployed with **Streamlit**.  
 The application predicts churn risk in real time and provides actionable business insights.
 
