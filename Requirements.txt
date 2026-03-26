@@ -1,0 +1,12 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Thu Mar 26 19:54:37 2026
+
+@author: anipi
+"""
+
+streamlit
+scikit-learn==1.4.2
+pandas
+numpy
+joblib
